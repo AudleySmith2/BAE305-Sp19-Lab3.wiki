@@ -2,7 +2,7 @@
 
 # By: AJ Smith & Jordan McKinney
 # Summary
-In this lab, we used 
+In this lab, we found the voltages and currents of two different circuits using KVL and KCL, calculated the voltage and currents of a 
 # Materials
 Materials used where the soldering iron and tin, the Sparkfun chassis plates, wheels, line follower boards, and battery pack as well as wires, two bread boards, and an Arduino.# Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
