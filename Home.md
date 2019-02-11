@@ -17,8 +17,6 @@ Materials used were eight resistors, ranging from 220 ohms to 4.7 kilo ohms, a D
 5. We calculated the voltages and current of a potentiometer under different conditions.
 6. We used TinkerCAD to create a blink arduino circuit with a analog input.
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab3/blob/master/Lab%203%20sim%204.JPG)
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
 Test equipment used were a Fluke DMM and a laptop.
 # Test Procedures
