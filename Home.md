@@ -33,4 +33,4 @@ For the potentiometer:
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab3/blob/master/Lab%203-3.JPG)
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+Due to all of the fuses within the DMM breaking, we decided to not measure the current on the breadboard for the second circuit. This led to a lack of measurements on the current on the seond breadboard.
