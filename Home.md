@@ -2,9 +2,10 @@
 
 # By: AJ Smith & Jordan McKinney
 # Summary
-In this lab, we found the voltages and currents of two different circuits using KVL and KCL, calculated the voltage and currents of a 
+In this lab, we found the voltages and currents of two different circuits using KVL and KCL, calculated the voltage and currents of a potentiometer, and used TinkerCAD to practice arduino use.
 # Materials
-Materials used where the soldering iron and tin, the Sparkfun chassis plates, wheels, line follower boards, and battery pack as well as wires, two bread boards, and an Arduino.# Assembly Procedures
+Materials used were eight resistors, ranging from 220 ohms to 4.7 kilo ohms, a DCPS, and a breadboard.
+# Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 1. This is step 1.
@@ -13,7 +14,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+Test equipment used were a Fluke DMM and a laptop.
 # Test Procedures
 How did you test the system to get your results
 # Test Results
