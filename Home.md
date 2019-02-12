@@ -2,11 +2,11 @@
 
 # By: AJ Smith & Jordan McKinney
 # Summary
-In this lab, we found the voltages and currents of two different circuits using KVL and KCL, calculated the voltage and currents of a potentiometer, and used TinkerCAD to practice arduino use.
+In this lab, we found the voltages and currents of two different circuits using Kirchhoff's Voltage Law and Kirchhoff's Current Law, calculated the voltage and currents of a potentiometer, and used TinkerCAD to practice arduino use.
 # Materials
-Materials used were eight resistors, ranging from 220 ohms to 4.7 kilo ohms, a DCPS, and a breadboard.
+Materials used were eight resistors, ranging from 220 ohms to 4.7 kilo ohms, a DC Power Source, and a breadboard.
 # Assembly Procedures
-1. We assembled the inital circuit on the breadboard and the simulation.
+1. We assembled the initial circuit on the breadboard and the simulation.
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab3/blob/master/ecbcee252b8349f0b0c834c1141b5492.jpeg)
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab3/blob/master/Lab%203%20sim1.JPG)
 2. We measured the voltage and current on both the breadboard and simulation.
@@ -18,19 +18,27 @@ Materials used were eight resistors, ranging from 220 ohms to 4.7 kilo ohms, a D
 6. We used TinkerCAD to create a blink arduino circuit with a analog input.
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab3/blob/master/Lab%203%20sim%204.JPG)
 # Test Equipment
-Test equipment used were a Fluke DMM and a laptop.
+Test equipment used were a Fluke Digital Multimeter and a laptop.
 # Test Procedures
-To gather measurements on the breadboard, we used the Fluke DMM. For measurements in the simulation, we plced probes on the measured areas.
+To gather measurements on the breadboard, we used the Fluke DMM. For measurements in the simulation, we placed probes on the measured areas.
 # Test Results
 For the initial circuit:
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab3/blob/master/Lab3-1.JPG)
 
 For the second circuit:
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab3/blob/master/Lab3-2.1.JPG)
+Q1: I1+I2+I3+I4+I6+I7=0
+ I5+I6+I7=0
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab3/blob/master/Lab%203-2.2.JPG)
 
+Q2: The R6 & R7 branches have the same voltage. The R2 & R4 branches have the same voltage. The R2 & R6 branches do not have the same voltage.
+Q3: The difference in voltage is due to R5 causing a voltage drop to the R6 & R7 branches.
 For the potentiometer:
+
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab3/blob/master/Lab%203-3.JPG)
 
+Q4, Q5, Q6, and Q7 are answered in the results.
 # Discussion
 Due to all of the fuses within the DMM breaking, we decided to not measure the current on the breadboard for the second circuit. This led to a lack of measurements on the current on the seond breadboard.
+
+The results show the different voltages and currents within a series and parallel circuit, showing the common current along a series loop and the constant voltage along a branch in a parallel circuit.
