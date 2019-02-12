@@ -27,11 +27,13 @@ For the initial circuit:
 
 For the second circuit:
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab3/blob/master/Lab3-2.1.JPG)
+
 Q1: I1+I2+I3+I4+I6+I7=0
  I5+I6+I7=0
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab3/blob/master/Lab%203-2.2.JPG)
 
 Q2: The R6 & R7 branches have the same voltage. The R2 & R4 branches have the same voltage. The R2 & R6 branches do not have the same voltage.
+
 Q3: The difference in voltage is due to R5 causing a voltage drop to the R6 & R7 branches.
 For the potentiometer:
 
